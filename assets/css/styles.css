@@ -70,7 +70,7 @@ html {
   scroll-padding-top: 96px;
   -webkit-text-size-adjust: 100%;
 }
-html, body { overflow-x: hidden; }
+html, body { overflow-x: clip; }
 body {
   margin: 0;
   font-family: var(--font-body);
@@ -351,12 +351,12 @@ h2 em { font-style: italic; font-weight: 420; color: var(--berry); }
 .about-lead { font-size: clamp(1.08rem, 1.4vw, 1.24rem); line-height: 1.6; color: var(--ink); font-weight: 500; margin: 1.4rem 0 1rem; max-width: 56ch; }
 .about p { color: var(--ink-2); line-height: 1.68; max-width: 58ch; margin: 0 0 1rem; }
 .about .about-award {
-  display: inline-flex; gap: .45rem; align-items: baseline;
+  display: inline-block;
   font-size: .88rem; line-height: 1.45; color: var(--ink);
   background: var(--butter-soft); border: 1px solid rgba(42, 26, 19, 0.14);
   padding: .55rem .9rem; border-radius: 12px; margin-top: .35rem;
 }
-.about-award span { color: var(--berry); }
+.about-award span { color: var(--berry); margin-right: .25rem; }
 .about-card-stack { position: relative; padding: 1.4rem 1rem 1.8rem 1.5rem; }
 .quote-card {
   position: relative; margin: 0; background: var(--cream);

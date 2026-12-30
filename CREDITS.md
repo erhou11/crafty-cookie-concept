@@ -20,7 +20,6 @@ served on its Bakesy page. It was cut out from its white background for this con
 | --- | --- | --- |
 | menu-12in-cookie-cake.webp | https://static-production.bakesy.app/1rfhasc42zvthdsguemp4yg7iwrw | 12 In Cookie Cakes |
 | menu-letter-cookie-cake.webp | https://static-production.bakesy.app/f6iibe20b8uy4c24vs9guosq9jp2 | Number / Letter Cookie Cake |
-| hero-lettercake.webp | https://static-production.bakesy.app/tqwpnb4z7dh6x0c572z5tuj5eaab | Number / Letter Cookie Cake |
 | menu-vintage-heart-cake.webp | https://static-production.bakesy.app/rnl5lcvddphxa2vwacg91fulexn8 | 8 In 3 Layer Vintage Heart Cakes |
 | menu-two-tier-6-8.webp | https://static-production.bakesy.app/dd5zd8453pw7x2ghi2hti44o6107 | 2 Tier 6 And 8 In Cakes |
 | menu-lemon-blueberry-cake.webp | https://static-production.bakesy.app/z4ude0xivw06jobbowkbfe9ig5su | Lemon Blueberry Cake (8 In) |
@@ -36,8 +35,6 @@ served on its Bakesy page. It was cut out from its white background for this con
 | menu-dumpling-cake-pop.webp | https://static-production.bakesy.app/vrc8x57trneld0nxsb897a9hepf5 | Dumpling Cake Pop |
 | menu-cinnamon-rolls.webp | https://static-production.bakesy.app/tnijsho9hniu3dpxb4paqqwyvryc | Cinnamon Rolls By Dozen |
 | menu-pepperoni-rolls.webp | https://static-production.bakesy.app/7y6unnk5hq6yny8y9yiu08pdfhok | Pepperoni Rolls By The Dozen |
-| hero-cakepops.webp | https://static-production.bakesy.app/0f69jxbi7yv25f40qfj28afpqyxm | Cake Pops By Dozen |
-| hero-cinnamonrolls.webp | https://static-production.bakesy.app/xkan2lh6dr1zye682slo02gw6m32 | Cinnamon Rolls By Dozen |
 
 ## Album (Bakesy gallery)
 
